@@ -94,7 +94,7 @@
                            </div>
                         </div>
                         <div class="product__add-cart">
-                           <a href="javascript:void(0)" class="fill-btn cart-btn">
+                           <a href="{% url 'add_cart' product.id %}" class="fill-btn cart-btn">
                               <span class="fill-btn-inner">
                                  <span class="fill-btn-normal">Add To Cart<i
                                        class="fa-solid fa-basket-shopping"></i></span>
